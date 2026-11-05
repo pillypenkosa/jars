@@ -37,6 +37,7 @@ const arrListJarsName = [
 	{ id: 'canada_dry' 				, title: 'Canada Dry' 				, } ,
 	{ id: 'carlsberg' 				, title: 'Carlsberg' 				, } ,
 	{ id: 'charlies' 				, title: 'Charlies' 				, } ,
+	{ id: 'cheat_code' 				, title: 'Cheat Code' 				, } ,
 	{ id: 'chupa_chups' 			, title: 'Chupa Chups' 				, } ,
 	{ id: 'clausthaler' 			, title: 'Clausthaler' 				, } ,
 	{ id: 'coca_cola' 				, title: 'Coca Cola' 				, } ,
