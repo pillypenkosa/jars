@@ -101,6 +101,7 @@ const arrListJars = [
 { id: 'hell_025_classic_football_fanatic' 						, title: 'Hell Classic Football Fanatic' 						, barcode: '599 9884 034469' 	, hash: { _025: 1, energy 	: 1 	, hell 				: 1, }, },
 { id: 'hell_025_classic_20_years_aniversary' 					, title: 'Hell Classic 20 Years Aniversary' 					, barcode: '5 999884 034469' 	, hash: { _025: 1, energy 	: 1 	, hell 				: 1, }, date: '2026-06-10', },
 { id: 'hell_025_ai' 											, title: 'Hell A.I.' 											, barcode: '599 9571 051793' 	, hash: { _025: 1, energy 	: 1 	, hell 				: 1, }, },
+{ id: 'hell_025_cactus_twist' 									, title: 'Hell Cactus Twist' 									, barcode: '5 999571 058365' 	, hash: { _025: 1, energy 	: 1 	, hell 				: 1, }, date: '2026-11-21', },
 { id: 'hell_025_cotton_candy_flavour' 							, title: 'Hell Cotton Candy Flavour' 							, barcode: '5 999571 058334' 	, hash: { _025: 1, energy 	: 1 	, hell 				: 1, }, date: '2026-09-11', },
 { id: 'hell_025_gamer_edition_arcade_tropical_bomb' 			, title: 'Hell Arcade Gamer Edition Tropical Bomb' 				, barcode: '599 9860 497899' 	, hash: { _025: 1, energy 	: 1 	, hell 				: 1, }, },
 { id: 'hell_025_gamer_edition_nova_chery_beam' 					, title: 'Hell Nova Gamer Edition Chery Beam' 					, barcode: '599 9860 497875' 	, hash: { _025: 1, energy 	: 1 	, hell 				: 1, }, },
