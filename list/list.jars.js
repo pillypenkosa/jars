@@ -313,6 +313,7 @@ const arrListJars = [
 { id: 'guarana_antarctica_033_brazilian_original' 	, title: 'Guarana Antarctica The Brazilian Original' 	, barcode: '560 1045 300022' 	, hash: { _033: 1, drink 		: 1 	, guarana 		: 1, }, date: '2025-11-22', },
 { id: 'guarana_antarctica_033_zero_sugar' 			, title: 'Guarana Antarctica Zero' 						, barcode: '560 1151 967096' 	, hash: { _033: 1, drink 		: 1 	, guarana 		: 1, }, date: '2025-11-22', },
 { id: 'heineken_033_ba' 							, title: 'Heineken 0.0 Beer' 							, barcode: '871 2000 053109' 	, hash: { _033: 1, beer0 		: 1 	, heineken 		: 1, }, },
+{ id: 'hoegaarden_033_ba_rosee' 					, title: 'Hoegaarden 0.0 Rosee' 						, barcode: '5 410228 243564' 	, hash: { _033: 1, beer0 		: 1 	, hoegaarden 	: 1, }, date: '2026-12-01', },
 { id: 'hoegaarden_033_ba' 							, title: 'Hoegaarden 0.0 Wit Blanche' 					, barcode: '541 0228 202929' 	, hash: { _033: 1, beer0 		: 1 	, hoegaarden 	: 1, }, },
 { id: 'irn_bru_033_sugar_free' 						, title: 'Irn Bru Sugar Free' 							, barcode: '5010 7223' 			, hash: { _033: 1, drink 		: 1 	, irn_bru 		: 1, }, },
 { id: 'irn_bru_033_xtra_raspberry_ripple' 			, title: 'Irn Bru Xtra Raspberry Ripple' 				, barcode: '500 0382 122555'	, hash: { _033: 1, drink 		: 1 	, irn_bru 		: 1, }, },

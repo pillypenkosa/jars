@@ -1,1 +1,1 @@
-const appVersion = '27.11.2026 16:05'; 
+const appVersion = '1.12.2026 16:05'; 
